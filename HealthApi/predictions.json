@@ -1,0 +1,38 @@
+[
+  {
+    "Id": "f1838e70-ec98-45b9-aad7-2354898d2ecf",
+    "Model": "diabetes",
+    "Input": {
+      "Pregnancies": 2,
+      "Glucose": 120,
+      "BloodPressure": 70,
+      "SkinThickness": 20,
+      "Insulin": 85,
+      "BMI": 28.5,
+      "DiabetesPedigreeFunction": 0.45,
+      "Age": 35
+    },
+    "Label": 1,
+    "Probability": 1,
+    "TimestampUtc": "2025-09-06T19:07:32.9650609Z",
+    "ClientId": null
+  },
+  {
+    "Id": "1ba3ed81-98c7-46d1-883b-38e28a6ae3b4",
+    "Model": "diabetes",
+    "Input": {
+      "Pregnancies": 2,
+      "Glucose": 120,
+      "BloodPressure": 70,
+      "SkinThickness": 20,
+      "Insulin": 85,
+      "BMI": 28.5,
+      "DiabetesPedigreeFunction": 0.45,
+      "Age": 35
+    },
+    "Label": 1,
+    "Probability": 1,
+    "TimestampUtc": "2025-09-06T19:09:59.2457503Z",
+    "ClientId": null
+  }
+]

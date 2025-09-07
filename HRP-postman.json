@@ -1,0 +1,83 @@
+{
+  "info": {
+    "name": "Medical Risk Prediction API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "a5c44f24-1234-4bcd-9876-abcdef123456"
+  },
+  "item": [
+    {
+      "name": "API Home",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": [""]
+        }
+      }
+    },
+    {
+      "name": "Predict Diabetes",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"features\": [45, 1, 120, 200, 0, 1, 32.1, 1]\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/predict/diabetes",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["predict", "diabetes"]
+        }
+      }
+    },
+    {
+      "name": "Predict Stroke",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"features\": [67, 0, 1, 0, 1, 2, 1, 228.69]\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/predict/stroke",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["predict", "stroke"]
+        }
+      }
+    },
+    {
+      "name": "Predict Heart Disease",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"features\": [56, 1, 153, 155, 1, 1, 1, 0, 24.99, 1, 1, 0, 1, 2, 7, 2, 342, 12.9, 12.3]\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/predict/heart",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["predict", "heart"]
+        }
+      }
+    }
+  ]
+}
